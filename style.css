@@ -1,0 +1,41 @@
+/* --- Default Light Mode Styles --- */
+body {
+    background-color: #f4f4f9;
+    color: #333333;
+    font-family: sans-serif;
+    transition: background-color 0.3s, color 0.3s; /* Makes the transition smooth */
+}
+
+.card {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+button {
+    padding: 10px 15px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+}
+
+/* --- Dark Mode Styles --- */
+/* When JavaScript adds the .dark-mode class to the body, these styles kick in */
+body.dark-mode {
+    background-color: #1e1e24;
+    color: #f4f4f9;
+}
+
+body.dark-mode .card {
+    background-color: #2a2a35;
+}
+
+body.dark-mode button {
+    background-color: #ffc107;
+    color: #333333;
+}
